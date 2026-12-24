@@ -1,104 +1,86 @@
-# Hi, I'm Mohamed Ibrahem 👋
+<a href="https://mohamed-ibrahem.vercel.app"><img src="assets/header.svg" width="100%" alt="Mohamed Ibrahem, software engineer. Backend, AI and data."></a>
 
-### Software Engineer | Backend Development | AI & Data Science
+I work across **backend, AI and data**: I collect and model the data, train the models that learn from it, and build the APIs that turn them into working products. Based in Alexandria, Egypt, with a B.Sc. in Computer Science from Alexandria University (2025). Open to full-time and remote roles.
 
-I'm a Computer and Data Science graduate from **Alexandria University, Egypt**, interested in building reliable software systems and practical applications powered by AI.
+[![Portfolio](https://img.shields.io/badge/Portfolio-0b1730?style=for-the-badge&logo=vercel&logoColor=e9c46a)](https://mohamed-ibrahem.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0b1730?style=for-the-badge)](https://www.linkedin.com/in/mohamed-ibrahem-8598b2234/)
+[![Email](https://img.shields.io/badge/Email-0b1730?style=for-the-badge&logo=gmail&logoColor=e9c46a)](mailto:mohameddowidar555@gmail.com)
 
-My main focus is Backend Development and Full-Stack Engineering. I enjoy understanding how systems work behind the scenes, solving technical problems, and turning ideas into complete products.
+## Projects
 
--  Alexandria, Egypt
--  B.Sc. in Computer and Data Science — Alexandria University
--  Interested in Backend Engineering, REST APIs, and System Design
--  Background in Machine Learning, Data Science, and AI Integration
+Open a project to see how it is built.
 
----
+<details open>
+<summary><b>TuneTag</b>: tags music by genre and sorts songs into playlists</summary>
+<br>
 
-##  Technical Skills
+It began as a notebook whose accuracy was inflated by data leakage. I fixed the evaluation, retrained the model, which now tags **84% of songs it has never heard** correctly, and rebuilt it as a full-stack app.
 
-**Programming Languages**
+```mermaid
+flowchart LR
+  A[React] --> B[NestJS API]
+  B --> C[(PostgreSQL)]
+  B --> D[FastAPI]
+  D --> E[librosa features + SVM]
+```
 
-JavaScript · TypeScript · Python · Java · SQL
+**[Code](https://github.com/mohamedmodar/music-genre-classification)** · NestJS, TypeScript, PostgreSQL, Prisma, FastAPI, scikit-learn, Docker
 
-**Backend Development**
+</details>
 
-Node.js · Express.js · REST APIs · FastAPI
+<details>
+<summary><b>NovaLearn</b>: recommends courses and builds learning paths</summary>
+<br>
 
-**Frontend Development**
+A freelance project for a client team. A hybrid recommender works from each learner's goals, skills and activity.
 
-React.js · HTML5 · CSS3 · Tailwind CSS · Bootstrap
+```mermaid
+flowchart LR
+  A[React] --> B[FastAPI]
+  B --> C[(PostgreSQL)]
+  B --> D[Hybrid recommender]
+  D --> E[TF-IDF]
+  D --> F[SBERT]
+  D --> G[Two-Tower]
+```
 
-**Databases**
+**[Code](https://github.com/mohamedmodar/nova-learn)** · **[Front-end demo](https://mohamedmodar.github.io/nova-learn/)** · FastAPI, SQLAlchemy, TensorFlow, SBERT, Docker
 
-MongoDB · Mongoose · PostgreSQL · MySQL
+</details>
 
-**AI & Data Science**
+<details>
+<summary><b>Inveslty</b>: apartment prices and investment guidance for Alexandria</summary>
+<br>
 
-Python · Pandas · NumPy · Scikit-learn · Machine Learning · NLP · Recommendation Systems · Generative AI Integration
+The graduation project I led. It estimates prices from scraped local listings and compares property, gold and US dollars against your goals.
 
-**Tools**
+```mermaid
+flowchart LR
+  A[React] --> B[Express API]
+  B --> C[(MongoDB)]
+  B --> D[FastAPI + XGBoost]
+  B --> E[Gemini]
+```
 
-Git · GitHub · VS Code
+**[Code](https://github.com/mohamedmodar/Inveslty)** · **[Front-end demo](https://mohamedmodar.github.io/Inveslty/)** · TypeScript, Express, MongoDB, FastAPI, XGBoost
 
----
+</details>
 
-##  Featured Projects
+<details>
+<summary><b>More projects</b>: LMS, blog API, hospital app, data analysis in R</summary>
+<br>
 
-### 1. [Inveslty — AI-Powered Investment Platform](https://github.com/mohamedmodar/Inveslty)
+| Project | What it is |
+|---|---|
+| [EduLearn LMS](https://github.com/mohamedmodar/LMS) | Courses, enrolment and progress. React, Express, TypeScript, MongoDB |
+| [Blog API](https://github.com/mohamedmodar/blog-post) | Posts, comments, likes and roles. Express, MongoDB, JWT |
+| [Hospital management](https://github.com/mohamedmodar/hospital_mangmnet) | Patients, staff and beds. Express, PostgreSQL, EJS |
+| [Grocery data analysis](https://github.com/mohamedmodar/data-analysis-by-R) | K-means and Apriori in R |
 
-An investment platform designed to help users explore investment opportunities by combining real estate price prediction with AI-powered investment recommendations.
+</details>
 
-**Tech Stack:** React, Node.js, Express, TypeScript, MongoDB, Python, FastAPI, Scikit-learn, Gemini API.
+## Tools
 
-### 2.[ NovaLearn — AI-Powered Adaptive Learning Platform](https://github.com/ramramsins/learning-platform-recommender_final)
-An adaptive learning platform that aims to personalize educational experiences by recommending learning paths based on users' goals, skill levels, and available study time.
+![Python, TypeScript, Node.js, NestJS, Express, FastAPI, PostgreSQL, MongoDB, Prisma, scikit-learn, TensorFlow, React, Docker, GitHub Actions, Nginx and Linux](https://skillicons.dev/icons?i=py,ts,nodejs,nestjs,express,fastapi,postgres,mongodb,prisma,sklearn,tensorflow,react,docker,githubactions,nginx,linux&perline=8)
 
-**Tech Stack:** React, Python, AI Recommendation Systems.
-
-
-### 3. [Music Genre Classification](https://github.com/mohamedmodar/music-genre-classification)
-
-A machine learning project focused on classifying music genres using audio features and classification techniques.
-
-### 4. [Hospital Management System](https://github.com/mohamedmodar/hospital_mangmnet)
-
-A web-based hospital management application built to organize hospital-related operations and data.
-
-**Tech Stack:** Node.js, Express, PostgreSQL, EJS, Bootstrap.
-
-### 5. [Online Learning Platform](https://github.com/mohamedmodar/Online-Learning-Plateform)
-
-A MERN-stack learning management platform designed to support online courses and educational experiences.
-
-### 6. [Blog Post](https://github.com/mohamedmodar/blog-post)
-
-A web development project focused on building a blog application.
-
----
-
-### 🌐 Connect with Me
-
-<p align="left">
-  <!-- GitHub -->
-  <a href="https://www.github.com/mohamedmodar" target="_blank" rel="noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" />
-      <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" />
-    </picture>
-  </a>
-  &nbsp;&nbsp;
-  <!-- LinkedIn -->
-  <a href="https://www.linkedin.com/in/mohamed-ibrahem-8598b2234/" target="_blank" rel="noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" />
-      <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" />
-    </picture>
-  </a>
-  &nbsp;&nbsp;
-  <!-- Email -->
-  <a href="mailto:mohameddowidar555@gmail.com" target="_blank" rel="noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" width="32" height="32" alt="Email" />
-  </a>
-</p>
-
+**Learning now:** Apache Airflow, Apache Spark, AWS (S3, Glue) and data warehousing.
